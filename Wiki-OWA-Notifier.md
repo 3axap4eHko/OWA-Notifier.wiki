@@ -1,1 +1,0 @@
-1. [What is OWA Notifier?](https://github.com/3axap4eHko/OWA-Notifier/wiki/What-is-OWA-Notifier)
