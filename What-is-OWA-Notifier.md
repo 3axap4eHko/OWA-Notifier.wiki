@@ -1,0 +1,2 @@
+OWA (Outlook Web Access) Notifier for Microsoft EWS (Microsoft Exchange Web Service). This extension does check count of unread emails in the Index folder of MS Exchange's Outlook Web Access 2010. 
+Attention! This is extension does not send and does not receive emails.
